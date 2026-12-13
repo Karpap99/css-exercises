@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+.class__selector{
+    background-color: pink;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+.cooler-class__selector{
+    font-size: 24px;
+
+}
+
+#id-1__selector{
+    color: blue;
+    font-size: 36px;
+}
+
+#id-2__selector{
+    background-color: lightgreen;
+    font-size: 24px;
+    font-weight: bold;
+}
